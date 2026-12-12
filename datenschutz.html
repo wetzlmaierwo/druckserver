@@ -1,0 +1,39 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutzerklärung – Druckserver</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><a href="./">Druckserver</a><a href="datenschutz.html">Datenschutzerklärung</a><a href="nutzungsbedingungen.html">Nutzungsbedingungen</a></nav>
+<h1>Datenschutzerklärung</h1>
+<h2>1. Wer die Anwendung betreibt und nutzt</h2>
+<p>„Druckserver“ ist eine private, nicht kommerzielle Anwendung. Betreiber und einziger Nutzer ist der Inhaber des Google-Kontos,
+mit dem die Anwendung angemeldet wird. Kontakt: über das GitHub-Profil, unter dem diese Seite veröffentlicht ist.</p>
+<h2>2. Welche Google-Daten verwendet werden</h2>
+<p>Die Anwendung erhält über die Google-Anmeldung (OAuth) Zugriff auf Google Drive des Betreibers. Technisch umfasst diese
+Berechtigung das gesamte Google Drive; die Software ist jedoch so eingerichtet, dass sie nur im Ordner „Druckserver“ und
+dessen Unterordnern arbeitet. Dort</p>
+<ul>
+<li>liest sie Dateinamen, Dateigröße, Änderungszeit, Prüfsumme und Datei-ID, um neue Druckaufträge zu erkennen,</li>
+<li>lädt sie PDF- und Bilddateien sowie optionale Auftragsdateien (JSON) herunter, um sie zu drucken,</li>
+<li>verschiebt sie Dateien zwischen den Unterordnern „Druckaufträge“, „In Bearbeitung“, „Gedruckt“ und „Fehler“,</li>
+<li>schreibt sie Statusdateien (Status.json, Status.txt), eine Anleitung (README.md) und kurze Fehlerbegründungen.</li>
+</ul>
+<p>Andere Dateien, E-Mails, Kontakte oder sonstige Google-Daten werden nicht abgerufen.</p>
+<h2>3. Wo die Daten verarbeitet und gespeichert werden</h2>
+<p>Die Verarbeitung erfolgt ausschließlich auf dem eigenen Druckserver im Heimnetz des Betreibers. Heruntergeladene Dateien werden
+nur für den Druck zwischengespeichert und danach gelöscht; die Originale bleiben im Google Drive des Betreibers. Lokal
+gespeichert werden ein Verlauf der Druckaufträge (Dateiname, Datei-ID, Zeitpunkt, Ergebnis) und die Google-Zugangsschlüssel
+(OAuth-Token), letztere nur mit Leserechten für den Dienst-Benutzer des Druckservers.</p>
+<h2>4. Weitergabe</h2>
+<p>Daten aus Google Drive werden an niemanden weitergegeben, nicht verkauft, nicht für Werbung verwendet und nicht zum Training
+von KI-Modellen genutzt. Es gibt keine Analyse- oder Tracking-Dienste. Ausgedruckt wird nur auf dem eigenen Drucker.</p>
+<p>Die Nutzung der über Google-APIs erhaltenen Informationen entspricht der
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+<h2>5. Speicherdauer und Widerruf</h2>
+<p>Der lokale Auftragsverlauf bleibt bestehen, bis der Betreiber ihn löscht. Der Zugriff kann jederzeit unter
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen werden; danach kann die
+Anwendung nicht mehr auf Google Drive zugreifen.</p>
+<h2>6. Diese Webseite</h2>
+<p>Diese Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten (z. B. IP-Adresse)
+gemäß der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.
+Der Betreiber selbst erhebt über diese Seite keine Daten und setzt keine Cookies.</p>
+<footer>Privates, nicht kommerzielles Projekt · Stand: 12. Dezember 2026</footer>
+</body></html>
